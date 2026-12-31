@@ -76,9 +76,9 @@ Jika pengguna **sudah** menyebutkan topik (dan/atau nama & foto), lewati langkah
 
 Setiap kali pengguna melampirkan foto anak (atau meminta personalisasi foto), **wajib terapkan 5 aturan ajaib ini** agar foto menyatu mulus dengan ilustrasi dan **tidak terlihat seperti tempelan kaku**:
 
-1. **Ekstraksi Subjek Bersih (*Clean Cutout*):**
+1. **Ekstraksi Subjek Bersih (*Clean Cutout*) & JANGAN UBAH WAJAH:**
    - Hapus latar belakang asli foto secara rapi termasuk sela rambut/baju; tambahkan *soft white die-cut sticker outline* tipis (2–4 px) **atau** tepi halus tanpa halo kasar.
-   - **Jaga kemiripan:** jangan ubah wajah, senyum, warna kulit, gaya rambut, maupun pakaian asli anak.
+   - **JANGAN UBAH WAJAH (Strict Face Preservation):** dilarang menggambar ulang (*re-draw*), mempercantik (*beautify*), membuat kartun, atau mengubah bentuk mata, hidung, mulut, pipi, ekspresi, warna kulit, gaya rambut, maupun pakaian asli anak dari foto terlampir. Gunakan wajah asli 100% identik dengan foto.
 2. **Penyelarasan Cahaya & Warna (*Ambient Harmonization*):**
    - Sesuaikan *exposure*, kontras, dan suhu warna foto sedikit hangat/pastel agar menyatu dengan latar krem-langit.
    - Beri *subtle pastel rim light* di tepi tubuh sesuai sumber cahaya utama poster (mis. cahaya matahari pagi/kuning lembut).
@@ -121,7 +121,8 @@ TITLE & HEADER:
 - Decorative top accents: soft bunting flags, clouds, tiny golden stars, sparkles, [theme props, e.g., rainbow / jungle leaves / hanging lanterns & distant pastel mosque silhouette].
 
 MAGIC PHOTO INTEGRATION (Seamless Blending — omit if no photo provided):
-- Extract the subject cleanly from the provided child photo(s) with smooth hair/edge masking and a thin soft white die-cut sticker outline. Preserve the child's exact face, expression, skin tone, hair, and outfit.
+- CRITICAL — DO NOT ALTER THE FACE: Use the exact, unmodified face of the child from the provided photo(s) 100% identically. Do NOT redraw, cartoonize, beautify, smooth, age, or reshape eyes, nose, mouth, cheeks, smile, expression, skin tone, hair, or outfit.
+- Extract the subject cleanly from the provided child photo(s) with smooth hair/edge masking and a thin soft white die-cut sticker outline.
 - Harmonize photo lighting, exposure, and color temperature slightly warmer/pastel so it blends naturally with the storybook background, with subtle matching rim light and soft ambient contact shadows.
 - Place each pose naturally into the scene with layered depth: [e.g., sitting on soft clouds with feet dangling / standing on grass with soft shadow under shoes / framed in a tilted Polaroid or vine frame], with small foreground clouds, leaves, or sparkles overlapping the edges slightly. Never cover any educational text or icons.
 
@@ -144,5 +145,5 @@ STYLE & QUALITY:
 - [ ] Format sudah **A3 portrait (`297 × 420 mm`, rasio `1:1.414`)** dengan margin aman cetak.
 - [ ] Jumlah item, urutan angka/huruf/langkah, dan kecocokan ikon dengan teks sudah benar 100%.
 - [ ] Tidak ada salah ketik (*typo*) pada teks Bahasa Indonesia maupun Inggris.
-- [ ] Jika memakai foto anak: tepi bersih, warna & cahaya menyatu, pose sesuai tempat, ada bayangan/overlap natural, wajah & pakaian asli tetap akurat.
+- [ ] Jika memakai foto anak: **wajah asli 100% tidak diubah/dikartunkan**, tepi bersih, warna & cahaya menyatu, pose sesuai tempat, ada bayangan/overlap natural, serta pakaian asli tetap akurat.
 - [ ] Kontras teks jelas di atas kartu pastel dan tidak tertutup dekorasi maupun foto.
