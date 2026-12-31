@@ -1,6 +1,6 @@
 # Skill Poster Edukasi Anak (`skill-poster-edukasi`)
 
-Agent skill siap pakai untuk merancang dan membuat **poster edukasi anak vertikal (9:16)** bergaya pastel ceria yang bisa dipersonalisasi dengan **nama & foto anak**.
+Agent skill siap pakai untuk merancang dan membuat **poster edukasi anak ukuran cetak A3 portrait (`297 × 420 mm`, rasio `1:1.414`)** bergaya pastel ceria, lengkap dengan **daftar pilihan materi siap generate** dan **Alat Ajaib Integrasi Foto** agar foto anak menyatu natural dengan desain.
 
 Cocok dipakai untuk membuat:
 - Poster belajar balita & PAUD (alfabet, angka, bentuk, warna, hewan, benda, tubuh, transportasi).
@@ -44,10 +44,12 @@ Cukup dari browser HP atau laptop, tidak perlu coding atau terminal:
 #### Cara Memakai di Gemini (3 Langkah)
 1. Buka Gem **Pembuat Poster Edukasi Anak** (atau chat yang sudah di-upload `SKILL.md`).
 2. *(Opsional)* Upload **1 foto anak** yang jelas jika ingin wajah anak muncul di poster, plus tulis **nama panggilan anak**.
-3. Kirim salah satu contoh kalimat ini (tinggal ganti bagian dalam tanda kutip):
-   - **Poster umum:** `Buatkan gambar poster edukasi anak "BUAH & SAYUR" bahasa Indonesia dan Inggris, nama anak "AYRA".`
-   - **Poster islami:** `Buatkan gambar poster edukasi islami "DOA HARIAN" isi 6 doa pendek, tanpa foto anak.`
-   - **Pakai referensi gaya sendiri:** *(upload 1 contoh poster)* lalu ketik `Buatkan gambar poster "PROFESI" dengan gaya mirip gambar ini, bahasa Indonesia saja.`
+3. Saat Gemini menampilkan **daftar materi poster**, cukup balas angkanya (misalnya `1` untuk Alfabet atau `10` untuk Gerakan Sholat), lalu tulis nama anak dan upload **1 foto anak** jika ingin dipersonalisasi.
+   Skill akan otomatis menerapkan **Alat Ajaib Integrasi Foto** (hapus latar rapi, selaraskan warna & cahaya pastel, sesuaikan posisi dengan pose duduk/berdiri, serta beri bayangan & layer kedalaman agar menyatu dengan desain).
+   Contoh kalimat langsung (tanpa lewat daftar):
+   - **Poster umum:** `Buatkan gambar poster A3 edukasi anak "BUAH & SAYUR" bahasa Indonesia dan Inggris, nama anak "AYRA".`
+   - **Poster islami:** `Buatkan gambar poster A3 edukasi islami "DOA HARIAN" isi 6 doa pendek, tanpa foto anak.`
+   - **Pakai referensi gaya sendiri:** *(upload 1 contoh poster)* lalu ketik `Buatkan gambar poster A3 "PROFESI" dengan gaya mirip gambar ini, bahasa Indonesia saja.`
 
 > **Tips:** Jika Gemini hanya membalas dengan teks *prompt*, cukup balas: **"Tolong langsung buatkan gambarnya berdasarkan prompt di atas."**
 
@@ -109,7 +111,7 @@ bahasa Indonesia saja, ramah anak usia 3–5 tahun.
 - **Foto anak:** gunakan foto beresolusi jelas dengan pencahayaan merata dan pose berbeda (berdiri, duduk, tertawa) agar hasil *cutout* terlihat natural.
 - **Tanpa foto:** cukup hapus bagian banner nama & slot foto pada prompt, lalu ganti dengan maskot kartun ramah anak.
 - **Privasi:** simpan foto anak dan poster hasil personalisasi di folder lokal yang di-ignore (`contoh-poster/`).
-- **Cetak:** rasio `9:16` (`1530 × 2720 px`) tajam untuk ukuran hingga sekitar A4/A3 dengan penyesuaian margin; upscale jika ingin mencetak lebih besar.
+- **Cetak:** format default **A3 portrait** (`297 × 420 mm`, rasio `1:1.414`, target cetak tajam `3508 × 4961 px` @ 300 DPI) dengan margin aman ±12–15 mm di tepi. Jika hasil generator beresolusi lebih rendah, upscale sebelum dicetak ukuran A3 penuh.
 
 ## Lisensi & Kontribusi
 
