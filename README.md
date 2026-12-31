@@ -22,11 +22,40 @@ skill-poster-edukasi/
 
 ---
 
-## Cara Menggunakan
+## Cara Menggunakan (Pilih yang Paling Mudah)
 
-### 1. Install sebagai Agent Skill (`npx skills`)
+### Opsi A — Paling Mudah untuk Orang Awam: Pakai di **Gemini** (Tanpa Install!)
 
-Jika memakai ekosistem [skills.sh](https://skills.sh/) (Claude Code, Antigravity, Cursor, dll.):
+Cukup dari browser HP atau laptop, tidak perlu coding atau terminal:
+
+#### Cara 1: Simpan sebagai **Gem** (Sekali Setup, Pakai Berkali-kali)
+1. Buka file [`SKILL.md`](SKILL.md) di halaman repo ini.
+2. Klik tombol **Copy raw file** (ikon salin di pojok kanan atas teks `SKILL.md`).
+3. Buka [gemini.google.com](https://gemini.google.com), lalu pilih menu **Gems** → **New Gem / Buat Gem**.
+4. Isi nama Gem, misalnya: `Pembuat Poster Edukasi Anak`.
+5. **Tempel (Paste)** isi `SKILL.md` yang tadi disalin ke kolom **Instructions / Instruksi**.
+6. Klik **Save / Simpan**. Selesai!
+
+#### Cara 2: Langsung Upload di Chat Gemini
+1. Download file `SKILL.md` (buka [`SKILL.md`](SKILL.md) → klik tombol **Download raw file**).
+2. Buka [gemini.google.com](https://gemini.google.com), klik tombol **+** / **Upload**, lalu pilih file `SKILL.md`.
+3. Langsung tulis poster apa yang ingin dibuat (lihat contoh di bawah).
+
+#### Cara Memakai di Gemini (3 Langkah)
+1. Buka Gem **Pembuat Poster Edukasi Anak** (atau chat yang sudah di-upload `SKILL.md`).
+2. *(Opsional)* Upload **1 foto anak** yang jelas jika ingin wajah anak muncul di poster, plus tulis **nama panggilan anak**.
+3. Kirim salah satu contoh kalimat ini (tinggal ganti bagian dalam tanda kutip):
+   - **Poster umum:** `Buatkan gambar poster edukasi anak "BUAH & SAYUR" bahasa Indonesia dan Inggris, nama anak "AYRA".`
+   - **Poster islami:** `Buatkan gambar poster edukasi islami "DOA HARIAN" isi 6 doa pendek, tanpa foto anak.`
+   - **Pakai referensi gaya sendiri:** *(upload 1 contoh poster)* lalu ketik `Buatkan gambar poster "PROFESI" dengan gaya mirip gambar ini, bahasa Indonesia saja.`
+
+> **Tips:** Jika Gemini hanya membalas dengan teks *prompt*, cukup balas: **"Tolong langsung buatkan gambarnya berdasarkan prompt di atas."**
+
+---
+
+### Opsi B — Untuk Pengguna AI Coding Agent (`npx skills`)
+
+Jika memakai ekosistem [skills.sh](https://skills.sh/) (Claude Code, Antigravity, Cursor, Gemini CLI, dll.):
 
 ```bash
 # Install di project saat ini
@@ -36,32 +65,27 @@ npx skills add staffbiasa/skill-poster-edukasi
 npx skills add staffbiasa/skill-poster-edukasi -g
 ```
 
-### 2. Gunakan Langsung Tanpa CLI
-
-1. Clone atau download repositori ini:
-   ```bash
-   git clone https://github.com/staffbiasa/skill-poster-edukasi.git
-   ```
-2. Berikan file [`SKILL.md`](SKILL.md) ke AI agent pilihanmu (atau salin isinya ke instruksi/system prompt).
-3. Saat membuat gambar di generator gambar (Gemini Image / Nano Banana, ChatGPT, Midjourney, dll.), kamu bisa menambahkan **1 gambar referensi gaya** pribadi dan **foto anak** jika ingin dipersonalisasi.
+Atau clone manual:
+```bash
+git clone https://github.com/staffbiasa/skill-poster-edukasi.git
+```
 
 ---
 
-## Contoh Prompt Siap Pakai
+## Contoh Prompt Tambahan
 
 ```text
-Gunakan skill poster-edukasi-anak untuk membuat prompt poster edukasi "BUAH & SAYUR"
-dwibahasa (Indonesia & Inggris), grid 4×4, dengan nama anak "AYRA".
-Sertakan 8 buah dan 8 sayur yang populer untuk balita.
+Buatkan gambar poster edukasi "BUAH & SAYUR" dwibahasa (Indonesia & Inggris),
+grid 4×4, dengan nama anak "AYRA". Sertakan 8 buah dan 8 sayur populer untuk balita.
 ```
 
 ```text
-Buatkan poster edukasi islami "DOA HARIAN" dengan layout urutan bernomor 2 kolom
-(6 doa pendek) bergaya pastel lembut dengan lentera dan siluet masjid, tanpa foto anak.
+Buatkan gambar poster edukasi islami "DOA HARIAN" dengan layout urutan bernomor
+2 kolom (6 doa pendek), gaya pastel lembut dengan lentera dan siluet masjid, tanpa foto anak.
 ```
 
 ```text
-Buatkan poster "PROFESI" menggunakan layout grid 4×4,
+Buatkan gambar poster "PROFESI" menggunakan layout grid 4×4,
 bahasa Indonesia saja, ramah anak usia 3–5 tahun.
 ```
 
