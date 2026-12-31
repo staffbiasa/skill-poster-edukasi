@@ -109,6 +109,8 @@ Penyusunan dan validasi materi edukasi anak (bahasa ramah balita/PAUD, nilai kar
 
 - **PAUDPEDIA — Direktorat PAUD, Kemendikdasmen RI:** [https://paudpedia.kemendikdasmen.go.id/](https://paudpedia.kemendikdasmen.go.id/)
   - Kanal yang relevan sebagai inspirasi materi: *Galeri Ceria* (Ruang Cerita, Ruang Bernyanyi, Ruang Baca, Ruang Bermain) serta artikel/panduan karakter dan stimulasi anak usia dini (misalnya program *7 Kebiasaan Anak Indonesia Hebat*).
+- **Rumah Pendidikan — Materi Sumber Belajar Jenjang PAUD (Kemendikdasmen RI):** [https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD)
+  - Pengkategorian materi sesuai tahap perkembangan usia dini (*Ruang Murid → Sumber Belajar → PAUD*): nilai agama & moral, jati diri, serta literasi awal/STEAM.
 
 > Catatan: Gunakan sebagai rujukan substansi dan bahasa yang sesuai tahap perkembangan anak; jangan mengklaim poster sebagai produk resmi Kemendikdasmen dan jangan memakai logo instansi tanpa izin.
 

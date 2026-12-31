@@ -126,6 +126,7 @@ bahasa Indonesia saja, ramah anak usia 3–5 tahun.
 Pembuatan dan validasi substansi materi edukasi anak (bahasa ramah balita/PAUD, stimulasi perkembangan, dan nilai karakter seperti *7 Kebiasaan Anak Indonesia Hebat*) merujuk pada:
 
 - **PAUDPEDIA — Direktorat PAUD, Kemendikdasmen RI:** [https://paudpedia.kemendikdasmen.go.id/](https://paudpedia.kemendikdasmen.go.id/)
+- **Rumah Pendidikan — Materi Sumber Belajar Jenjang PAUD (Kemendikdasmen RI):** [https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD)
 
 > Repositori ini adalah proyek komunitas independen (tidak berafiliasi resmi dengan Kemendikdasmen) dan tidak menyertakan logo instansi.
 
