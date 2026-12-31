@@ -103,6 +103,15 @@ Setiap kali pengguna melampirkan foto anak (atau meminta personalisasi foto), **
 | **5. Adegan Berlapis** | Transportasi, habitat hewan, lapisan bumi/langit | 3 zona adegan horizontal menyatu (mis. Udara, Darat, Laut) dengan objek dan label langsung di dalam adegan |
 | **6. Diagram Berlabel Foto** | Bagian tubuh, pakaian, anggota wajah | Foto full-body anak di tengah, garis putus-putus (*dashed callout*) mengarah ke kapsul label kiri & kanan |
 
+## Sumber & Rujukan Materi
+
+Penyusunan dan validasi materi edukasi anak (bahasa ramah balita/PAUD, nilai karakter, dan topik stimulasi usia dini) merujuk pada portal resmi:
+
+- **PAUDPEDIA — Direktorat PAUD, Kemendikdasmen RI:** [https://paudpedia.kemendikdasmen.go.id/](https://paudpedia.kemendikdasmen.go.id/)
+  - Kanal yang relevan sebagai inspirasi materi: *Galeri Ceria* (Ruang Cerita, Ruang Bernyanyi, Ruang Baca, Ruang Bermain) serta artikel/panduan karakter dan stimulasi anak usia dini (misalnya program *7 Kebiasaan Anak Indonesia Hebat*).
+
+> Catatan: Gunakan sebagai rujukan substansi dan bahasa yang sesuai tahap perkembangan anak; jangan mengklaim poster sebagai produk resmi Kemendikdasmen dan jangan memakai logo instansi tanpa izin.
+
 ## Alur Kerja Saat Membuat Poster
 
 1. Jika pengguna belum memilih materi → tampilkan **List Materi** di Langkah 0.

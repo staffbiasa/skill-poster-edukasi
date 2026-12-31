@@ -121,6 +121,14 @@ bahasa Indonesia saja, ramah anak usia 3–5 tahun.
 - **Privasi:** simpan foto anak dan poster hasil personalisasi di folder lokal yang di-ignore (`contoh-poster/`).
 - **Cetak:** format default **A3 portrait** (`297 × 420 mm`, rasio `1:1.414`, target cetak tajam `3508 × 4961 px` @ 300 DPI) dengan margin aman ±12–15 mm di tepi. Jika hasil generator beresolusi lebih rendah, upscale sebelum dicetak ukuran A3 penuh.
 
+## Sumber Referensi Materi
+
+Pembuatan dan validasi substansi materi edukasi anak (bahasa ramah balita/PAUD, stimulasi perkembangan, dan nilai karakter seperti *7 Kebiasaan Anak Indonesia Hebat*) merujuk pada:
+
+- **PAUDPEDIA — Direktorat PAUD, Kemendikdasmen RI:** [https://paudpedia.kemendikdasmen.go.id/](https://paudpedia.kemendikdasmen.go.id/)
+
+> Repositori ini adalah proyek komunitas independen (tidak berafiliasi resmi dengan Kemendikdasmen) dan tidak menyertakan logo instansi.
+
 ## Lisensi & Kontribusi
 
 Silakan *fork*, gunakan, dan kembangkan skill ini untuk kebutuhan belajar anak maupun komunitas. Jika menambahkan template/archetype baru, kirim *pull request* dengan memperbarui `SKILL.md` dan `README.md`.
