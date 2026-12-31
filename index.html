@@ -396,18 +396,8 @@
 
         <label class="check-line">
           <input type="checkbox" id="includePhotoBlock" checked>
-          Sertakan perintah Alat Ajaib Integrasi Foto (Jangan Ubah Wajah)
+          Sertakan perintah Alat Ajaib Integrasi Foto (Jangan Ubah Wajah — posisi otomatis sesuai materi)
         </label>
-
-        <div id="poseWrap">
-          <label for="pose">Posisi Foto di Poster</label>
-          <select id="pose">
-            <option value="sitting on soft clouds and a crescent moon with feet gently dangling">Duduk di awan / bulan sabit</option>
-            <option value="standing on the soft pastel meadow grass with a gentle contact shadow under the shoes">Berdiri di rumput dengan bayangan halus</option>
-            <option value="inside a tilted Polaroid or vine-decorated wooden frame at the header">Di dalam bingkai Polaroid / kayu</option>
-            <option value="standing full-body in the center of the poster for the callout labels">Berdiri full-body di tengah (Diagram Tubuh)</option>
-          </select>
-        </div>
       </section>
 
       <section class="card" aria-label="Hasil Prompt">
@@ -963,8 +953,6 @@
     const langEl = document.getElementById("lang");
     const ageGroupEl = document.getElementById("ageGroup");
     const includePhotoBlockEl = document.getElementById("includePhotoBlock");
-    const poseWrapEl = document.getElementById("poseWrap");
-    const poseEl = document.getElementById("pose");
     const outputEl = document.getElementById("output");
     const statusEl = document.getElementById("status");
     const photoInputEl = document.getElementById("photoInput");
@@ -991,6 +979,36 @@
       });
     }
 
+    const AUTO_POSE_BY_ID = {
+      tubuh: "standing full-body in the center of the poster as the main diagram subject so dashed callout lines point neatly to each body part",
+      hewan: "framed naturally inside cute rustic wooden twig and leafy vine frames right below the title header, blending with the jungle adventure theme",
+      transportasi: "sitting happily on a fluffy cloud in the upper UDARA sky band and standing or sitting safely by the sunny LAUT beach corner without blocking any vehicles",
+      sholat: "sitting joyfully on soft clouds near the top title banner and standing politely on the bottom meadow grass with a gentle contact shadow",
+      wudhu: "sitting cheerfully on soft pastel clouds on both sides of the title header and standing gently on the bottom grass near cute water droplets",
+      waktu_sholat: "sitting smiling on a soft cloud and a pastel crescent moon flanking the title, with a standing cutout gently on the bottom-left meadow grass",
+      rukun_iman: "sitting joyfully on a soft cloud and a golden crescent moon flanking the title, with a standing cutout gently on the bottom-right blooming grass",
+      rukun_islam: "sitting happily on a fluffy cloud on the left and a crescent moon on the right, with a standing cutout on the bottom-left meadow grass",
+      doa_harian: "sitting peacefully on soft clouds near the title banner beside glowing hanging lanterns and gentle meadow flowers",
+      indonesia_negeriku: "standing proudly on the pastel meadow hills flanking the title banner near waving red-white bunting flags and tropical leaves",
+      lingkungan: "framed beside lush green leaves at the header and standing gently on the blooming meadow grass near happy plants",
+      kebersihan_diri: "placed cheerfully beside soft clouds, soap bubbles, and sparkles at the top header without covering any habit steps",
+      emosi_perasaan: "framed inside a tilted Polaroid card decorated with tiny stars and pastel hearts beside the title header",
+      kontras_tinggi_0_6: "placed inside one small soft rounded frame tucked gently beside the top title so the large high-contrast shapes remain completely clear and uncluttered",
+      suara_hewan_0_2: "sitting cheerfully on a soft cloud beside the title header waving playfully toward the big animal cards",
+      kata_pertama_0_2: "framed inside a warm tilted Polaroid card decorated with tiny hearts and stars right beside the title header",
+      tahapan_gerak_0_2: "sitting happily on a soft pastel cloud flanking the title header with soft bunting and rainbow arcs behind",
+      alfabet: "sitting playfully on a hot air balloon or soft clouds and inside a small tilted Polaroid frame flanking the title header",
+      angka: "standing and sitting cheerfully on soft clouds flanking the title header above the wide counting cards",
+      bentuk: "standing joyfully beside the big pastel rainbow header and sitting cleanly at the bottom-left corner next to the color palette bar",
+      benda: "placed naturally in a tilted Polaroid frame and standing gently beside the title header with playful stars and confetti",
+      buah_sayur: "framed neatly beside fresh leafy garden accents and a smiling sun at the top header without blocking any fruit or vegetable cards",
+      profesi: "sitting joyfully on soft clouds near the title banner surrounded by tiny golden stars, bunting flags, and playful sparkles"
+    };
+
+    function getAutoPose(topicId) {
+      return AUTO_POSE_BY_ID[topicId] || "sitting naturally on soft clouds or inside a cute tilted frame flanking the title header with gentle shadows";
+    }
+
     function buildPrompt() {
       const topic = TOPICS.find((t) => t.id === topicEl.value) || TOPICS[0];
       const isCustom = topic.id === "custom";
@@ -998,10 +1016,9 @@
       const ageGroup = ageGroupEl.value;
       const childName = childNameEl.value.trim().toUpperCase();
       const usePhoto = includePhotoBlockEl.checked;
-      const pose = poseEl.value;
+      const pose = getAutoPose(topic.id);
 
       customFieldsEl.classList.toggle("hidden", !isCustom);
-      poseWrapEl.classList.toggle("hidden", !usePhoto);
 
       const title = isCustom ? (customTitleEl.value.trim().toUpperCase() || "JUDUL POSTER") : topic.title;
       const subtitleLine = (!isCustom && bilingual && topic.subtitle)
@@ -1073,13 +1090,9 @@ STYLE & QUALITY:
       buildPrompt();
     }
 
-    topicEl.addEventListener("change", () => {
-      const topic = TOPICS.find((t) => t.id === topicEl.value);
-      if (topic && topic.defaultPose) poseEl.value = topic.defaultPose;
-      buildPrompt();
-    });
+    topicEl.addEventListener("change", buildPrompt);
 
-    [customTitleEl, customItemsEl, childNameEl, langEl, ageGroupEl, includePhotoBlockEl, poseEl].forEach((el) => {
+    [customTitleEl, customItemsEl, childNameEl, langEl, ageGroupEl, includePhotoBlockEl].forEach((el) => {
       el.addEventListener("input", buildPrompt);
       el.addEventListener("change", buildPrompt);
     });

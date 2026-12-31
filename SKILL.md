@@ -95,10 +95,8 @@ Setiap kali pengguna melampirkan foto anak (atau meminta personalisasi foto), **
 2. **Penyelarasan Cahaya & Warna (*Ambient Harmonization*):**
    - Sesuaikan *exposure*, kontras, dan suhu warna foto sedikit hangat/pastel agar menyatu dengan latar krem-langit.
    - Beri *subtle pastel rim light* di tepi tubuh sesuai sumber cahaya utama poster (mis. cahaya matahari pagi/kuning lembut).
-3. **Penempatan Sesuai Pose (*Pose-Aware Integration*):**
-   - Pose **duduk**: letakkan duduk di atas awan empuk, bulan sabit, atau tepi bingkai kartu atas dengan kaki sedikit menjuntai ke depan.
-   - Pose **berdiri**: tempatkan di padang rumput/jalan adegan (atau di tengah poster untuk diagram bagian tubuh) lengkap dengan **bayangan kontak halus** (*soft ambient contact shadow*) tepat di bawah sepatu.
-   - Pose **close-up / tertawa**: masukkan ke balon udara, bingkai kayu/ranting, atau kartu Polaroid miring yang dihiasi daun/bintang.
+3. **Penempatan Otomatis Sesuai Konteks Materi (*Context-Aware Placement*):**
+   - Jangan meminta pengguna memilih posisi foto — tentukan otomatis sesuai tema/materi (misalnya: *Bagian Tubuh* → berdiri full-body di tengah; *Hewan* → bingkai ranting/kayu; *Transportasi* → awan di zona udara & pantai zona laut; *Islami* → duduk di awan/bulan sabit & berdiri di rumput; *Kontras Tinggi 0–6 bln* → bingkai kecil di header agar bentuk kontras tetap lapang).
 4. **Kedalaman Layer (*Overlap & Depth*):**
    - Selipkan sedikit elemen ilustrasi di **depan** maupun **belakang** foto (contoh: ujung awan di bawah kaki, ranting/daun memeluk tepi bingkai, sparkle kecil di sekitar bahu) agar foto terasa hidup di dalam dunia poster.
 5. **Skala & Kesopanan Visual:**
