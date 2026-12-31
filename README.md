@@ -13,6 +13,7 @@ Cocok dipakai untuk membuat:
 
 ```text
 skill-poster-edukasi/
+├── index.html     # Web app sederhana (pilih materi & foto → prompt A3 siap salin)
 ├── SKILL.md       # Instruksi skill untuk AI agent (standar skills.sh)
 ├── README.md      # Panduan lengkap penggunaan
 └── .gitignore     # Mengabaikan file lokal seperti .DS_Store dan contoh-poster/
@@ -24,7 +25,14 @@ skill-poster-edukasi/
 
 ## Cara Menggunakan (Pilih yang Paling Mudah)
 
-### Opsi A — Paling Mudah untuk Orang Awam: Pakai di **Gemini** (Tanpa Install!)
+### Opsi 0 — Paling Praktis: Pakai Web App Sederhana (`index.html`)
+
+Tinggal **pilih materi → pilih foto anak → klik Salin Prompt → Buka Gemini**. Tanpa coding, tanpa install, dan foto **tidak diunggah ke server mana pun** (100% di browser lokal).
+
+- **Langsung di laptop:** download / clone repo ini, lalu klik dua kali file [`index.html`](index.html).
+- **Online via GitHub Pages:** buka *Settings → Pages → Source: Deploy from a branch (`main` / root)* di repo GitHub agar orang lain bisa membukanya langsung lewat link browser (`https://staffbiasa.github.io/skill-poster-edukasi/`).
+
+### Opsi A — Pakai Langsung di **Gemini** (Tanpa Install!)
 
 Cukup dari browser HP atau laptop, tidak perlu coding atau terminal:
 

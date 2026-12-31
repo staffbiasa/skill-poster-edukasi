@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generator Poster Edukasi Anak A3</title>
+  <style>
+    :root {
+      --bg-top: #d8eff9;
+      --bg-bottom: #fff9e8;
+      --card: #ffffff;
+      --ink: #2c3a47;
+      --muted: #607080;
+      --accent: #f4b41a;
+      --accent-dark: #d99600;
+      --primary: #3a86ff;
+      --primary-dark: #2667cc;
+      --mint: #cbebd6;
+      --coral: #fbd0c7;
+      --border: #e3e8ee;
+      --radius: 16px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Nunito", "Quicksand", ui-rounded, system-ui, -apple-system, sans-serif;
+      color: var(--ink);
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 60%, #e7f5d3 100%);
+      min-height: 100vh;
+      padding: 20px 16px 40px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #4a3200;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.5px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.2;
+      color: #1f3b5c;
+    }
+
+    header p {
+      margin: 0 auto;
+      max-width: 600px;
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (max-width: 780px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--card);
+      border: 2px solid #fff;
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: 0 8px 24px rgba(44, 58, 71, 0.08);
+    }
+
+    .card h2 {
+      margin: 0 0 14px;
+      font-size: 17px;
+      color: #1f3b5c;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .step {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin: 14px 0 6px;
+      color: var(--ink);
+    }
+
+    label:first-of-type { margin-top: 0; }
+
+    input[type="text"],
+    select,
+    textarea {
+      width: 100%;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 14px;
+      font-family: inherit;
+      color: var(--ink);
+      background: #fafcff;
+    }
+
+    input[type="text"]:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: #fff;
+    }
+
+    .dropzone {
+      border: 2px dashed #9ec5f8;
+      background: #f4f9ff;
+      border-radius: 14px;
+      padding: 16px;
+      text-align: center;
+      cursor: pointer;
+      transition: background 0.15s, border-color 0.15s;
+    }
+
+    .dropzone:hover,
+    .dropzone.drag {
+      background: #e9f3ff;
+      border-color: var(--primary);
+    }
+
+    .dropzone input { display: none; }
+
+    .dropzone-hint {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .preview-wrap {
+      margin-top: 12px;
+      display: none;
+      align-items: center;
+      gap: 12px;
+      background: var(--mint);
+      padding: 10px;
+      border-radius: 12px;
+    }
+
+    .preview-wrap.show { display: flex; }
+
+    .preview-wrap img {
+      width: 64px;
+      height: 64px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .preview-meta {
+      flex: 1;
+      font-size: 13px;
+      min-width: 0;
+    }
+
+    .preview-meta strong {
+      display: block;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .privacy-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 8px;
+      line-height: 1.4;
+    }
+
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    @media (max-width: 480px) {
+      .row-2 { grid-template-columns: 1fr; }
+    }
+
+    .hidden { display: none; }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    button,
+    .btn-link {
+      border: none;
+      border-radius: 12px;
+      padding: 11px 16px;
+      font-size: 14px;
+      font-weight: 800;
+      font-family: inherit;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      transition: transform 0.08s, background 0.15s;
+    }
+
+    button:active,
+    .btn-link:active { transform: scale(0.98); }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      flex: 1;
+    }
+
+    .btn-primary:hover { background: var(--primary-dark); }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #4a3200;
+      flex: 1;
+    }
+
+    .btn-accent:hover { background: var(--accent-dark); color: #fff; }
+
+    .btn-ghost {
+      background: #fff;
+      color: #b42318;
+      border: 1px solid #f2b8b5;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    #output {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 12.5px;
+      line-height: 1.5;
+      min-height: 360px;
+      resize: vertical;
+      background: #f8fafc;
+    }
+
+    .howto {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: #fff7dc;
+      border: 1px solid #f5dfa0;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    .howto ol {
+      margin: 6px 0 0 18px;
+      padding: 0;
+    }
+
+    .status {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #1f7a4c;
+      min-height: 18px;
+      margin-top: 8px;
+    }
+
+    .check-line {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 12px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .check-line input { width: auto; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">UKURAN CETAK A3 PORTRAIT · 297 × 420 MM</div>
+      <h1>Generator Poster Edukasi Anak</h1>
+      <p>Pilih materi dan (opsional) foto anak, lalu salin prompt siap pakai ke Gemini — lengkap dengan perintah <strong>Alat Ajaib Integrasi Foto</strong> (wajah asli 100% tidak diubah).</p>
+    </header>
+
+    <div class="grid">
+      <section class="card" aria-label="Pengaturan Poster">
+        <h2><span class="step">1</span> Atur Materi &amp; Foto Anak</h2>
+
+        <label for="topic">Pilih Materi Poster</label>
+        <select id="topic"></select>
+
+        <div id="customFields" class="hidden">
+          <label for="customTitle">Judul Poster Custom</label>
+          <input type="text" id="customTitle" placeholder="Contoh: RASA &amp; EMOSI">
+          <label for="customItems">Daftar Item (1 baris per item)</label>
+          <textarea id="customItems" rows="4" placeholder="SENANG (HAPPY) — wajah tersenyum ceria&#10;SEDIH (SAD) — wajah berkaca-kaca&#10;MARAH (ANGRY) — alis berkerut lucu"></textarea>
+        </div>
+
+        <div class="row-2">
+          <div>
+            <label for="childName">Nama Anak (Opsional)</label>
+            <input type="text" id="childName" placeholder="Contoh: AYRA">
+          </div>
+          <div>
+            <label for="lang">Bahasa</label>
+            <select id="lang">
+              <option value="bilingual">Dwibahasa (ID + EN)</option>
+              <option value="id">Bahasa Indonesia Saja</option>
+            </select>
+          </div>
+        </div>
+
+        <label>Foto Anak (Opsional)</label>
+        <label class="dropzone" id="dropzone" for="photoInput">
+          <input type="file" id="photoInput" accept="image/*">
+          <strong>Klik untuk pilih foto anak</strong>
+          <div class="dropzone-hint">atau tarik &amp; lepas gambar ke sini (JPG / PNG / WebP)</div>
+        </label>
+
+        <div class="preview-wrap" id="previewWrap">
+          <img id="previewImg" alt="Pratinjau foto anak">
+          <div class="preview-meta">
+            <strong id="previewName">foto.jpg</strong>
+            <span>Siap dipakai &amp; wajah asli tidak akan diubah.</span>
+          </div>
+          <button type="button" class="btn-ghost" id="removePhoto">Hapus</button>
+        </div>
+
+        <div class="privacy-note">
+          🔒 Privasi aman: foto hanya ditampilkan di browser perangkat Anda dan <strong>tidak diunggah ke server mana pun</strong>. Saat membuka Gemini, lampirkan file foto ini secara manual bersama prompt.
+        </div>
+
+        <label class="check-line">
+          <input type="checkbox" id="includePhotoBlock" checked>
+          Sertakan perintah Alat Ajaib Integrasi Foto (Jangan Ubah Wajah)
+        </label>
+
+        <div id="poseWrap">
+          <label for="pose">Posisi Foto di Poster</label>
+          <select id="pose">
+            <option value="sitting on soft clouds and a crescent moon with feet gently dangling">Duduk di awan / bulan sabit</option>
+            <option value="standing on the soft pastel meadow grass with a gentle contact shadow under the shoes">Berdiri di rumput dengan bayangan halus</option>
+            <option value="inside a tilted Polaroid or vine-decorated wooden frame at the header">Di dalam bingkai Polaroid / kayu</option>
+            <option value="standing full-body in the center of the poster for the callout labels">Berdiri full-body di tengah (Diagram Tubuh)</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="card" aria-label="Hasil Prompt">
+        <h2><span class="step">2</span> Salin &amp; Buat di Gemini</h2>
+        <textarea id="output" readonly aria-label="Prompt poster A3 siap pakai"></textarea>
+
+        <div class="btn-row">
+          <button type="button" class="btn-primary" id="copyBtn">📋 Salin Prompt</button>
+          <a class="btn-link btn-accent" href="https://gemini.google.com/app" target="_blank" rel="noopener noreferrer">✨ Buka Gemini</a>
+        </div>
+        <div class="status" id="status" role="status" aria-live="polite"></div>
+
+        <div class="howto">
+          <strong>Cara pakai (20 detik):</strong>
+          <ol>
+            <li>Klik <strong>Salin Prompt</strong> di atas.</li>
+            <li>Klik <strong>Buka Gemini</strong>, lalu tempel prompt ke kolom chat.</li>
+            <li>Jika memakai foto anak, klik tombol <strong>+</strong> di Gemini dan lampirkan foto yang sama, lalu kirim!</li>
+          </ol>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    const TOPICS = [
+      {
+        group: "Edukasi Umum",
+        id: "alfabet",
+        label: "1. Alfabet A–Z (Grid 5×5 + 1)",
+        title: "ALFABET",
+        subtitle: "A–Z",
+        archetype: "Grid Kartu (5 columns x 5 rows + 1 centered card for Z)",
+        theme: "rainbow, bunting flags, paper airplane, tiny golden stars, and cute toys at the bottom",
+        bg: "warm cream-to-soft-sky-blue pastel gradient",
+        items: [
+          ["Aa — APEL", "APPLE", "cute red apple"],
+          ["Bb — BOLA", "BALL", "colorful beach ball"],
+          ["Cc — CERI", "CHERRY", "pair of red cherries"],
+          ["Dd — DONAT", "DONUT", "pink frosted donut"],
+          ["Ee — ES KRIM", "ICE CREAM", "strawberry ice cream cone"],
+          ["Ff — FLAMINGO", "FLAMINGO", "cute pink flamingo"],
+          ["Gg — GAJAH", "ELEPHANT", "friendly baby elephant"],
+          ["Hh — HARIMAU", "TIGER", "smiling cute tiger"],
+          ["Ii — IKAN", "FISH", "cheerful striped fish"],
+          ["Jj — JERUK", "ORANGE", "round orange fruit"],
+          ["Kk — KUCING", "CAT", "cute orange cat"],
+          ["Ll — LEBAH", "BEE", "happy little bee"],
+          ["Mm — MOBIL", "CAR", "cute red car"],
+          ["Nn — NANAS", "PINEAPPLE", "yellow pineapple"],
+          ["Oo — ORANGUTAN", "ORANGUTAN", "friendly orangutan"],
+          ["Pp — PISANG", "BANANA", "yellow banana"],
+          ["Qq — QUOKKA", "QUOKKA", "smiling quokka"],
+          ["Rr — ROKET", "ROCKET", "colorful toy rocket"],
+          ["Ss — SINGA", "LION", "cute smiling lion"],
+          ["Tt — TOPI", "HAT", "cute cap"],
+          ["Uu — UBUR-UBUR", "JELLYFISH", "pink jellyfish"],
+          ["Vv — VAS", "VASE", "flower vase"],
+          ["Ww — WORTEL", "CARROT", "orange carrot"],
+          ["Xx — XILOFON", "XYLOPHONE", "rainbow toy xylophone"],
+          ["Yy — YOYO", "YOYO", "red-yellow yoyo"],
+          ["Zz — ZEBRA", "ZEBRA", "cute smiling zebra"]
+        ]
+      },
+      {
+        group: "Edukasi Umum",
+        id: "angka",
+        label: "2. Angka & Berhitung (1–10, Pecahan, Ratusan–Milyar)",
+        title: "ANGKA",
+        subtitle: "NUMBERS",
+        archetype: "Kartu 2 Kolom Lebar (2 columns x 8 rows of wide horizontal rounded pastel cards)",
+        theme: "smiling sun, clouds, bunting, stars, and paper airplane",
+        bg: "warm cream-to-soft-sky-blue pastel gradient",
+        items: [
+          ["1 — SATU", "ONE", "1 smiling sun"],
+          ["2 — DUA", "TWO", "2 red apples"],
+          ["3 — TIGA", "THREE", "3 yellow stars"],
+          ["4 — EMPAT", "FOUR", "4 yellow ducks"],
+          ["5 — LIMA", "FIVE", "5 colorful balloons"],
+          ["6 — ENAM", "SIX", "6 pink hearts"],
+          ["7 — TUJUH", "SEVEN", "7 strawberries"],
+          ["8 — DELAPAN", "EIGHT", "8 blue flowers"],
+          ["9 — SEMBILAN", "NINE", "9 smiling clouds"],
+          ["10 — SEPULUH (PULUHAN)", "TEN (TENS)", "10 beach balls"],
+          ["1/2 — SETENGAH (PECAHAN)", "HALF (FRACTIONS)", "half pizza illustration"],
+          ["1/4 — SEPEREMPAT (PECAHAN)", "QUARTER (FRACTIONS)", "quarter slice pizza illustration"],
+          ["100 — SERATUS (RATUSAN)", "ONE HUNDRED (HUNDREDS)", "10x10 grid of 100 tiny stars"],
+          ["1.000 — SERIBU (RIBUAN)", "ONE THOUSAND (THOUSANDS)", "base-ten cube block"],
+          ["1.000.000 — SATU JUTA (JUTAAN)", "ONE MILLION (MILLIONS)", "gold coin bag labeled 1.000.000"],
+          ["1.000.000.000 — SATU MILYAR (MILYARAN)", "ONE BILLION (BILLIONS)", "globe with treasure chest labeled 1.000.000.000"]
+        ]
+      },
+      {
+        group: "Edukasi Umum",
+        id: "bentuk",
+        label: "3. Bentuk & Warna (Grid 3×3 + Palet Warna)",
+        title: "BENTUK & WARNA",
+        subtitle: "SHAPES & COLORS",
+        archetype: "Grid Kartu (3 columns x 3 rows of chunky rounded square cards + 1 horizontal color palette bar at the bottom)",
+        theme: "big pastel rainbow, balloons, confetti, clouds, and sparkles",
+        bg: "warm pastel yellow-to-sky-blue gradient with rainbow arcs",
+        items: [
+          ["LINGKARAN — MERAH", "CIRCLE — RED", "red circle"],
+          ["PERSEGI — BIRU", "SQUARE — BLUE", "blue square"],
+          ["SEGITIGA — KUNING", "TRIANGLE — YELLOW", "yellow triangle"],
+          ["PERSEGI PANJANG — HIJAU", "RECTANGLE — GREEN", "green rectangle"],
+          ["OVAL — UNGU", "OVAL — PURPLE", "purple oval"],
+          ["BINTANG — ORANYE", "STAR — ORANGE", "orange star"],
+          ["HATI — MERAH MUDA", "HEART — PINK", "pink heart"],
+          ["BELAH KETUPAT — COKELAT", "DIAMOND — BROWN", "brown diamond"],
+          ["SEGILIMA — HIJAU TUA", "PENTAGON — DARK GREEN", "dark green pentagon"]
+        ]
+      },
+      {
+        group: "Edukasi Umum",
+        id: "hewan",
+        label: "4. Hewan / Animals (Grid 4×4)",
+        title: "HEWAN",
+        subtitle: "ANIMALS",
+        archetype: "Grid Kartu (4 columns x 4 rows of rounded pastel cards)",
+        theme: "jungle leaves, vines, cute birds, paw prints, and wooden twig frames",
+        bg: "warm cream pastel gradient with green leaf accents at top",
+        items: [
+          ["SINGA", "LION", "cute smiling lion"],
+          ["GAJAH", "ELEPHANT", "cute baby elephant"],
+          ["JERAPAH", "GIRAFFE", "tall cute giraffe"],
+          ["MONYET", "MONKEY", "happy monkey"],
+          ["HARIMAU", "TIGER", "cute tiger"],
+          ["ZEBRA", "ZEBRA", "cute zebra"],
+          ["BERUANG", "BEAR", "waving brown bear"],
+          ["PANDA", "PANDA", "cute panda holding bamboo"],
+          ["KOALA", "KOALA", "koala on a branch"],
+          ["KELINCI", "RABBIT", "cute white rabbit"],
+          ["KUCING", "CAT", "cute orange cat"],
+          ["ANJING", "DOG", "friendly puppy"],
+          ["DOMBA", "SHEEP", "fluffy white sheep"],
+          ["BEBEK", "DUCK", "cute yellow duck"],
+          ["LUMBA-LUMBA", "DOLPHIN", "smiling dolphin"],
+          ["IKAN", "FISH", "colorful cute fish"]
+        ]
+      },
+      {
+        group: "Edukasi Umum",
+        id: "benda",
+        label: "5. Benda Sekitar / Things Around Me (Grid 4×4)",
+        title: "BENDA SEKITAR",
+        subtitle: "THINGS AROUND ME",
+        archetype: "Grid Kartu (4 columns x 4 rows of rounded pastel cards)",
+        theme: "tiny stars, confetti dots, clouds, and cheerful sparkles",
+        bg: "warm cream pastel gradient",
+        items: [
+          ["MEJA", "TABLE", "wooden table"],
+          ["KURSI", "CHAIR", "wooden chair"],
+          ["PINTU", "DOOR", "wooden door"],
+          ["JENDELA", "WINDOW", "window with curtains"],
+          ["LAMPU", "LAMP", "warm desk lamp"],
+          ["JAM", "CLOCK", "round wall clock"],
+          ["BUKU", "BOOK", "closed storybook"],
+          ["PENSIL", "PENCIL", "yellow pencil"],
+          ["GELAS", "GLASS", "glass of water"],
+          ["SENDOK", "SPOON", "silver spoon"],
+          ["BANTAL", "PILLOW", "fluffy pillow"],
+          ["SEPATU", "SHOES", "red sneaker"],
+          ["TAS", "BAG", "cute backpack"],
+          ["BOLA", "BALL", "colorful soccer ball"],
+          ["PIRING", "PLATE", "white round plate"],
+          ["MAINAN", "TOYS", "wooden building blocks"]
+        ]
+      },
+      {
+        group: "Edukasi Umum",
+        id: "buah_sayur",
+        label: "6. Buah & Sayur (Grid 4×4)",
+        title: "BUAH & SAYUR",
+        subtitle: "FRUITS & VEGETABLES",
+        archetype: "Grid Kartu (4 columns x 4 rows of rounded pastel cards, top 2 rows fruits, bottom 2 rows vegetables)",
+        theme: "leafy borders, smiling sun, tiny sparkles, and fresh garden accents",
+        bg: "warm cream-to-soft-mint pastel gradient",
+        items: [
+          ["APEL", "APPLE", "shiny red apple"],
+          ["PISANG", "BANANA", "yellow banana"],
+          ["JERUK", "ORANGE", "bright orange fruit"],
+          ["STROBERI", "STRAWBERRY", "cute strawberry"],
+          ["SEMANGKA", "WATERMELON", "watermelon slice"],
+          ["ANGGUR", "GRAPES", "purple grape bunch"],
+          ["MANGGA", "MANGO", "yellow-orange mango"],
+          ["NANAS", "PINEAPPLE", "cute pineapple"],
+          ["WORTEL", "CARROT", "orange carrot"],
+          ["BROKOLI", "BROCCOLI", "green broccoli"],
+          ["TOMAT", "TOMATO", "red tomato"],
+          ["JAGUNG", "CORN", "yellow corn cob"],
+          ["TIMUN", "CUCUMBER", "green cucumber"],
+          ["TERONG", "EGGPLANT", "purple eggplant"],
+          ["KENTANG", "POTATO", "brown potato"],
+          ["BAYAM", "SPINACH", "fresh green spinach leaves"]
+        ]
+      },
+      {
+        group: "Edukasi Umum",
+        id: "transportasi",
+        label: "7. Transportasi: Udara, Darat & Laut (Adegan Berlapis)",
+        title: "TRANSPORTASI",
+        subtitle: "TRANSPORTATION",
+        archetype: "Adegan Berlapis (3 horizontal full-width scenery bands: UDARA/sky, DARAT/road & railway, LAUT/ocean)",
+        theme: "smiling sun, rainbow, fluffy clouds, trees, coral reef, and fish",
+        bg: "three stacked pastel illustrated environments (sky, green meadow road, blue sea)",
+        items: [
+          ["UDARA — PESAWAT", "AIRPLANE", "blue-white airplane in the sky"],
+          ["UDARA — HELIKOPTER", "HELICOPTER", "cute red helicopter"],
+          ["UDARA — BALON UDARA", "HOT AIR BALLOON", "pastel hot air balloon"],
+          ["UDARA — ROKET", "ROCKET", "small colorful rocket"],
+          ["DARAT — MOBIL", "CAR", "red car on curved road"],
+          ["DARAT — BUS", "BUS", "yellow bus"],
+          ["DARAT — KERETA API", "TRAIN", "colorful train on tracks"],
+          ["DARAT — SEPEDA", "BICYCLE", "blue bicycle"],
+          ["LAUT — KAPAL", "SHIP", "passenger ship on waves"],
+          ["LAUT — PERAHU LAYAR", "SAILBOAT", "colorful sailboat"],
+          ["LAUT — KAPAL SELAM", "SUBMARINE", "yellow submarine underwater"],
+          ["LAUT — JET SKI", "JET SKI", "teal jet ski on waves"]
+        ]
+      },
+      {
+        group: "Edukasi Umum",
+        id: "tubuh",
+        label: "8. Bagian Tubuh / Parts of the Body (Diagram Berlabel Foto)",
+        title: "BAGIAN TUBUH",
+        subtitle: "PARTS OF THE BODY",
+        archetype: "Diagram Berlabel Foto (child standing full-body in center with dashed callout lines pointing to rounded pill labels on left & right)",
+        theme: "pastel rainbow, bunting flags, paper airplane, clouds, music notes, and grass with flowers at bottom",
+        bg: "warm cream-to-soft-sky-blue pastel gradient with soft meadow grass at bottom",
+        defaultPose: "standing full-body in the center of the poster for the callout labels",
+        items: [
+          ["KEPALA", "HEAD", "dashed line pointing to head"],
+          ["MATA", "EYE", "dashed line pointing to eye"],
+          ["HIDUNG", "NOSE", "dashed line pointing to nose"],
+          ["TELINGA", "EAR", "dashed line pointing to ear"],
+          ["MULUT", "MOUTH", "dashed line pointing to mouth"],
+          ["BAHU", "SHOULDER", "dashed line pointing to shoulder"],
+          ["SIKU", "ELBOW", "dashed line pointing to elbow"],
+          ["LENGAN", "ARM", "dashed line pointing to arm"],
+          ["PERUT", "STOMACH", "dashed line pointing to stomach"],
+          ["TANGAN", "HAND", "dashed line pointing to hand"],
+          ["LUTUT", "KNEE", "dashed line pointing to knee"],
+          ["KAKI", "LEG", "dashed line pointing to leg"],
+          ["TELAPAK KAKI", "FOOT", "dashed line pointing to foot"]
+        ]
+      },
+      {
+        group: "Edukasi Umum",
+        id: "profesi",
+        label: "9. Profesi / Cita-Cita (Grid 4×4)",
+        title: "PROFESI",
+        subtitle: "PROFESSIONS",
+        archetype: "Grid Kartu (4 columns x 4 rows of rounded pastel cards)",
+        theme: "rainbow, clouds, stars, bunting flags, and playful sparkles",
+        bg: "warm cream-to-soft-sky-blue pastel gradient",
+        items: [
+          ["DOKTER", "DOCTOR", "friendly child doctor with stethoscope"],
+          ["GURU", "TEACHER", "smiling teacher with book"],
+          ["POLISI", "POLICE", "kind police officer"],
+          ["PEMADAM KEBAKARAN", "FIREFIGHTER", "cute firefighter with helmet"],
+          ["PILOT", "PILOT", "pilot in cap with toy plane"],
+          ["ASTRONOT", "ASTRONAUT", "cute astronaut in space suit"],
+          ["KOKI", "CHEF", "smiling chef with chef hat"],
+          ["PETANI", "FARMER", "farmer with straw hat"],
+          ["DOKTER GIGI", "DENTIST", "smiling dentist with toothbrush"],
+          ["PELUKIS", "PAINTER", "artist with palette and brush"],
+          ["NAKHODA", "CAPTAIN", "ship captain with hat"],
+          ["PENYANYI", "SINGER", "happy singer with microphone"],
+          ["ARSITEK", "ARCHITECT", "builder/architect with hard hat"],
+          ["ILMUWAN", "SCIENTIST", "cute scientist with safe beaker"],
+          ["ATLET", "ATHLETE", "happy kid athlete with medal"],
+          ["FOTOGRAFER", "PHOTOGRAPHER", "smiling kid with camera"]
+        ]
+      },
+      {
+        group: "Edukasi Islami",
+        id: "sholat",
+        label: "10. Gerakan Sholat (6 Langkah Bernomor)",
+        title: "GERAKAN SHOLAT",
+        subtitle: "PRAYER MOVEMENTS",
+        archetype: "Urutan Bernomor (2 columns x 3 rows of rounded pastel cards with numbered circular badges 1–6)",
+        theme: "pastel bunting flags, hanging Islamic lantern, distant soft mosque silhouettes, clouds, golden sparkles, and meadow grass with flowers",
+        bg: "soft sky-blue-to-warm-cream pastel gradient with gentle meadow grass at bottom",
+        items: [
+          ["1. TAKBIRATUL IHRAM", "RAISING HANDS", "cute Muslim boy raising both hands on prayer mat"],
+          ["2. RUKUK", "BOWING", "boy bowing respectfully with hands on knees"],
+          ["3. I'TIDAL", "STANDING UPRIGHT", "boy standing upright calmly"],
+          ["4. SUJUD", "PROSTRATION", "boy prostrating gently on prayer mat"],
+          ["5. DUDUK DI ANTARA DUA SUJUD", "SITTING BETWEEN PROSTRATIONS", "boy sitting calmly on prayer mat"],
+          ["6. SALAM", "GREETING", "boy sitting and smiling turning head for salam"]
+        ]
+      },
+      {
+        group: "Edukasi Islami",
+        id: "wudhu",
+        label: "11. Tata Cara Wudhu (8 Langkah Bernomor)",
+        title: "TATA CARA WUDHU",
+        subtitle: "ABLUTION STEPS",
+        archetype: "Urutan Bernomor (2 columns x 4 rows of rounded white-pastel cards with teal numbered circular badges 1–8)",
+        theme: "bunting flags, soft clouds, water droplets with cute faces, subtle mosque dome, and meadow flowers at bottom",
+        bg: "soft sky-blue-to-cream pastel gradient with green grass at bottom",
+        items: [
+          ["1. CUCI TANGAN", "WASH HANDS", "cute Muslim boy washing hands under faucet"],
+          ["2. KUMUR-KUMUR", "RINSE MOUTH", "boy rinsing mouth with clean water"],
+          ["3. BASUH HIDUNG", "RINSE NOSE", "boy gently cleaning nose with water"],
+          ["4. BASUH WAJAH", "WASH FACE", "boy washing face gently"],
+          ["5. BASUH TANGAN SAMPAI SIKU", "WASH ARMS TO ELBOWS", "boy washing arms up to elbows"],
+          ["6. USAP KEPALA", "WIPE HEAD", "boy wiping head with wet hands"],
+          ["7. BASUH TELINGA", "CLEAN EARS", "boy gently cleaning ears"],
+          ["8. BASUH KAKI", "WASH FEET", "boy washing feet cleanly"]
+        ]
+      },
+      {
+        group: "Edukasi Islami",
+        id: "waktu_sholat",
+        label: "12. Sholat 5 Waktu & Jumlah Rakaat (5 Banner Baris)",
+        title: "SHOLAT 5 WAKTU",
+        subtitle: "FIVE DAILY PRAYERS",
+        archetype: "Banner Baris Horizontal (5 stacked wide rounded white cards: time-of-day mosque illustration + clock on left, name & rakaat pill badge on right)",
+        theme: "bunting flags, hanging lanterns, birds, mosque silhouettes, crescent moon, stars, and blooming meadow grass",
+        bg: "soft sky-blue-to-warm-cream pastel gradient with green meadow at bottom",
+        items: [
+          ["SUBUH — 2 RAKAAT", "FAJR — 2 RAKAT", "pastel purple dawn mosque sky with clock"],
+          ["DZUHUR — 4 RAKAAT", "DHUHR — 4 RAKAT", "bright blue midday sky mosque with smiling sun & clock"],
+          ["ASHAR — 4 RAKAAT", "ASR — 4 RAKAT", "warm golden afternoon mosque sky with clock"],
+          ["MAGHRIB — 3 RAKAAT", "MAGHRIB — 3 RAKAT", "soft orange sunset mosque with lanterns & clock"],
+          ["ISYA — 4 RAKAAT", "ISHA — 4 RAKAT", "calm starry night mosque with crescent moon & clock"]
+        ]
+      },
+      {
+        group: "Edukasi Islami",
+        id: "rukun_iman",
+        label: "13. Rukun Iman (6 Kartu Bernomor)",
+        title: "RUKUN IMAN",
+        subtitle: "PILLARS OF FAITH",
+        archetype: "Urutan Bernomor (2 columns x 3 rows of rounded pastel cards with numbered circular badges 1–6)",
+        theme: "bunting flags, hanging lanterns, crescent moon, clouds, stars, butterflies, distant pastel mosque silhouettes, and blooming grass",
+        bg: "soft sky-blue-to-cream pastel gradient with green grass at bottom",
+        items: [
+          ["1. IMAN KEPADA ALLAH", "BELIEF IN ALLAH", "radiant golden crescent moon above soft clouds"],
+          ["2. IMAN KEPADA MALAIKAT", "BELIEF IN ANGELS", "soft glowing white-gold wings in clouds"],
+          ["3. IMAN KEPADA KITAB", "BELIEF IN SCRIPTURES", "holy Quran on wooden rehal stand"],
+          ["4. IMAN KEPADA RASUL", "BELIEF IN PROPHETS", "peaceful green-domed mosque with palms"],
+          ["5. IMAN KEPADA HARI KIAMAT", "BELIEF IN THE LAST DAY", "pastel starry cosmos with moon, planet, and shooting stars"],
+          ["6. IMAN KEPADA QADA & QADAR", "BELIEF IN DIVINE DECREE", "sprout growing under sun, rain cloud, and rainbow"]
+        ]
+      },
+      {
+        group: "Edukasi Islami",
+        id: "rukun_islam",
+        label: "14. Rukun Islam (5 Kartu Bernomor)",
+        title: "RUKUN ISLAM",
+        subtitle: "PILLARS OF ISLAM",
+        archetype: "Urutan Bernomor (2 columns for 1–4, 1 centered bottom card for 5, with numbered circular badges 1–5)",
+        theme: "big pastel rainbow, bunting flags, hanging lanterns, crescent moon, clouds, mosque dome, and meadow flowers",
+        bg: "soft sky-blue-to-cream pastel gradient with rainbow and grass at bottom",
+        items: [
+          ["1. SYAHADAT — Mengucapkan dua kalimat syahadat", "SHAHADAH", "raised index finger next to warm golden heart"],
+          ["2. SHOLAT — Sholat lima waktu", "PRAYER", "pastel mosque with prayer rug"],
+          ["3. ZAKAT — Membayar zakat", "CHARITY", "charity box with golden coins and heart"],
+          ["4. PUASA — Berpuasa di bulan Ramadan", "FASTING", "crescent moon, lantern, dates, and glass of water"],
+          ["5. HAJI — Ibadah haji bila mampu", "PILGRIMAGE", "cute clean illustration of the Kaaba surrounded by clouds"]
+        ]
+      },
+      {
+        group: "Edukasi Islami",
+        id: "doa_harian",
+        label: "15. Doa Harian Anak (6 Doa Pendek)",
+        title: "DOA HARIAN ANAK",
+        subtitle: "DAILY PRAYERS",
+        archetype: "Urutan Bernomor (2 columns x 3 rows of rounded pastel cards with numbered circular badges 1–6)",
+        theme: "soft bunting flags, hanging lanterns, crescent moon, sparkles, distant pastel mosque silhouettes, and blooming grass",
+        bg: "soft sky-blue-to-cream pastel gradient with gentle meadow at bottom",
+        items: [
+          ["1. DOA SEBELUM MAKAN", "BEFORE EATING", "cute child smiling at a bowl of food"],
+          ["2. DOA SESUDAH MAKAN", "AFTER EATING", "happy child wiping hands gratefully after meal"],
+          ["3. DOA SEBELUM TIDUR", "BEFORE SLEEP", "cozy bed with smiling moon and stars"],
+          ["4. DOA BANGUN TIDUR", "WAKING UP", "happy child stretching in sunny morning"],
+          ["5. DOA MASUK MASJID", "ENTERING MOSQUE", "pastel mosque entrance doorway"],
+          ["6. DOA UNTUK ORANG TUA", "FOR PARENTS", "cute child raising hands in prayer with soft heart"]
+        ]
+      },
+      {
+        group: "Lainnya",
+        id: "custom",
+        label: "16. Custom — Tulis Topik Sendiri",
+        title: "JUDUL POSTER",
+        subtitle: "",
+        archetype: "Grid Kartu (clean balanced grid matching the item count)",
+        theme: "soft bunting flags, clouds, tiny golden stars, sparkles, and blooming grass at bottom",
+        bg: "warm cream-to-soft-sky-blue pastel gradient",
+        items: []
+      }
+    ];
+
+    const topicEl = document.getElementById("topic");
+    const customFieldsEl = document.getElementById("customFields");
+    const customTitleEl = document.getElementById("customTitle");
+    const customItemsEl = document.getElementById("customItems");
+    const childNameEl = document.getElementById("childName");
+    const langEl = document.getElementById("lang");
+    const includePhotoBlockEl = document.getElementById("includePhotoBlock");
+    const poseWrapEl = document.getElementById("poseWrap");
+    const poseEl = document.getElementById("pose");
+    const outputEl = document.getElementById("output");
+    const statusEl = document.getElementById("status");
+    const photoInputEl = document.getElementById("photoInput");
+    const dropzoneEl = document.getElementById("dropzone");
+    const previewWrapEl = document.getElementById("previewWrap");
+    const previewImgEl = document.getElementById("previewImg");
+    const previewNameEl = document.getElementById("previewName");
+    const removePhotoEl = document.getElementById("removePhoto");
+    const copyBtnEl = document.getElementById("copyBtn");
+
+    function populateTopics() {
+      const groups = {};
+      TOPICS.forEach((t) => {
+        if (!groups[t.group]) {
+          const og = document.createElement("optgroup");
+          og.label = t.group;
+          groups[t.group] = og;
+          topicEl.appendChild(og);
+        }
+        const opt = document.createElement("option");
+        opt.value = t.id;
+        opt.textContent = t.label;
+        groups[t.group].appendChild(opt);
+      });
+    }
+
+    function buildPrompt() {
+      const topic = TOPICS.find((t) => t.id === topicEl.value) || TOPICS[0];
+      const isCustom = topic.id === "custom";
+      const bilingual = langEl.value === "bilingual";
+      const childName = childNameEl.value.trim().toUpperCase();
+      const usePhoto = includePhotoBlockEl.checked;
+      const pose = poseEl.value;
+
+      customFieldsEl.classList.toggle("hidden", !isCustom);
+      poseWrapEl.classList.toggle("hidden", !usePhoto);
+
+      const title = isCustom ? (customTitleEl.value.trim().toUpperCase() || "JUDUL POSTER") : topic.title;
+      const subtitleLine = (!isCustom && bilingual && topic.subtitle)
+        ? `\n- Subtitle: "${topic.subtitle}"`
+        : "";
+      const nameLine = childName
+        ? `\n- Name banner: Yellow ribbon banner right below the title reading "${childName}"`
+        : "";
+
+      const photoBlock = usePhoto
+        ? `
+MAGIC PHOTO INTEGRATION (Seamless Blending):
+- CRITICAL — DO NOT ALTER THE FACE: Use the exact, unmodified face of the child from the provided photo(s) 100% identically. Do NOT redraw, cartoonize, beautify, smooth, age, or reshape eyes, nose, mouth, cheeks, smile, expression, skin tone, hair, or outfit.
+- Extract the subject cleanly from the provided child photo(s) with smooth hair/edge masking and a thin soft white die-cut sticker outline.
+- Harmonize photo lighting, exposure, and color temperature slightly warmer/pastel so it blends naturally with the storybook background, with subtle matching rim light and soft ambient contact shadows.
+- Place each pose naturally into the scene with layered depth: ${pose}, with small foreground clouds, leaves, or sparkles overlapping the edges slightly. Never cover any educational text or icons.`
+        : `
+NO CHILD PHOTO:
+- Do not include real human photos; add one or two small cute cartoon mascot accents if helpful while keeping educational items clear and uncluttered.`;
+
+      let itemLines = "";
+      if (isCustom) {
+        const lines = customItemsEl.value
+          .split("\n")
+          .map((l) => l.trim())
+          .filter(Boolean);
+        itemLines = lines.length
+          ? lines.map((l, i) => `${i + 1}. ${l}`).join("\n")
+          : `1. "[ITEM 1]" — [deskripsi ilustrasi singkat]\n2. "[ITEM 2]" — [deskripsi ilustrasi singkat]`;
+      } else {
+        itemLines = topic.items
+          .map(([idLabel, enLabel, desc], i) => {
+            const text = bilingual ? `"${idLabel}" ("${enLabel}")` : `"${idLabel}"`;
+            return `${i + 1}. ${text} — ${desc}`;
+          })
+          .join("\n");
+      }
+
+      const langText = bilingual
+        ? "bilingual Indonesian (primary, bold) and English (secondary, smaller)"
+        : "Indonesian only";
+
+      outputEl.value = `Create a print-ready A3 portrait (297 x 420 mm, aspect ratio 1:1.414 / ~3508 x 4961 px equivalent) personalized kids' educational poster in ${langText}. Leave a clean safe print margin (~12-15 mm) around all edges.
+
+TITLE & HEADER:
+- Main title at the top in chunky rounded playful display font with white sticker outline and soft shadow: "${title}"${subtitleLine}${nameLine}
+- Decorative accents: ${topic.theme}.
+${photoBlock}
+
+LAYOUT — ${topic.archetype}:
+- Background: ${topic.bg}.
+- Use rounded pastel cards rotating soft coral (#FBD0C7), peach (#FCE0C1), butter yellow (#FFF2B2), mint (#CBEBD6), sky blue (#CDE4F7), lavender (#DFD3F2), blush pink (#FBD4E0), and teal (#CBE4E2) with thin white borders, matching darker border/text accents, and soft shadows.
+
+ITEMS (exact text, correct spelling, one clear cute illustration per item):
+${itemLines}
+
+STYLE & QUALITY:
+- Cute storybook children's illustration, soft rounded dark-brown outlines, flat-pastel gentle shading, joyful uncluttered composition, generous padding.
+- Crisp, highly legible rounded uppercase sans-serif typography suitable for wall printing at A3 size. Zero typos, zero duplicate items, zero watermarks.`;
+    }
+
+    function showPhoto(file) {
+      if (!file || !file.type.startsWith("image/")) return;
+      const url = URL.createObjectURL(file);
+      previewImgEl.src = url;
+      previewNameEl.textContent = file.name;
+      previewWrapEl.classList.add("show");
+      includePhotoBlockEl.checked = true;
+      buildPrompt();
+    }
+
+    topicEl.addEventListener("change", () => {
+      const topic = TOPICS.find((t) => t.id === topicEl.value);
+      if (topic && topic.defaultPose) poseEl.value = topic.defaultPose;
+      buildPrompt();
+    });
+
+    [customTitleEl, customItemsEl, childNameEl, langEl, includePhotoBlockEl, poseEl].forEach((el) => {
+      el.addEventListener("input", buildPrompt);
+      el.addEventListener("change", buildPrompt);
+    });
+
+    photoInputEl.addEventListener("change", (e) => showPhoto(e.target.files[0]));
+
+    ["dragenter", "dragover"].forEach((ev) => {
+      dropzoneEl.addEventListener(ev, (e) => {
+        e.preventDefault();
+        dropzoneEl.classList.add("drag");
+      });
+    });
+
+    ["dragleave", "drop"].forEach((ev) => {
+      dropzoneEl.addEventListener(ev, (e) => {
+        e.preventDefault();
+        dropzoneEl.classList.remove("drag");
+      });
+    });
+
+    dropzoneEl.addEventListener("drop", (e) => {
+      const file = e.dataTransfer.files[0];
+      showPhoto(file);
+    });
+
+    removePhotoEl.addEventListener("click", () => {
+      photoInputEl.value = "";
+      previewImgEl.removeAttribute("src");
+      previewWrapEl.classList.remove("show");
+      buildPrompt();
+    });
+
+    copyBtnEl.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(outputEl.value);
+      } catch {
+        outputEl.select();
+        document.execCommand("copy");
+      }
+      statusEl.textContent = "✅ Prompt tersalin! Tempel di Gemini + lampirkan foto anak (jika pakai).";
+      setTimeout(() => { statusEl.textContent = ""; }, 4000);
+    });
+
+    populateTopics();
+    buildPrompt();
+  </script>
+</body>
+</html>
