@@ -130,6 +130,7 @@ Pembuatan dan validasi substansi materi edukasi anak (bahasa ramah balita/PAUD, 
 - **PAUDPEDIA — Direktorat PAUD, Kemendikdasmen RI:** [https://paudpedia.kemendikdasmen.go.id/](https://paudpedia.kemendikdasmen.go.id/)
 - **Rumah Pendidikan — Materi Sumber Belajar Jenjang PAUD (Kemendikdasmen RI):** [https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD)
   - **469 materi** sudah dirapikan menjadi katalog JSON di [`referensi/materi-paud.json`](referensi/materi-paud.json) — terbagi atas **3 kelompok usia** (`3–4 Tahun`: 71, `4–5 Tahun`: 189, `5–6 Tahun`: 209), **3 elemen CP PAUD** (Nilai Agama & Budi Pekerti, Jati Diri, Literasi/Matematika/STEAM), dan **6 tema utama** (*Makhluk Ciptaan Tuhan, Diri Sendiri, Lingkungan, Indonesia Negeriku, Pekerjaan, Makanan & Minuman*).
+- **Kelompok Usia 0–2 Tahun:** mengacu pada **STPPA (Standar Tingkat Pencapaian Perkembangan Anak)** Kemendikdasmen (tahapan `0–3`, `3–6`, `6–9`, `9–12`, `12–18`, dan `18–24` bulan) untuk stimulasi sensorik, motorik, bahasa, dan kata pertama.
 
 > Repositori ini adalah proyek komunitas independen (tidak berafiliasi resmi dengan Kemendikdasmen) dan tidak menyertakan logo instansi.
 

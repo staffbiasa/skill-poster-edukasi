@@ -40,11 +40,17 @@ Balas angkanya saja ya (boleh tambahkan nama anak & lampirkan foto!):
 18. Menjaga Lingkungan (6 Aksi Baik Pilah Sampah & Rawat Alam)
 19. Indonesia Negeriku (Grid 3×2: Budaya & Nusantara)
 
+👶 Stimulasi Usia 0–2 Tahun (Rujukan STPPA):
+20. Kartu Kontras Tinggi (0–6 Bulan · Grid 3×2 Bentuk Besar)
+21. Suara Hewan Pertama (6–24 Bulan · Grid 3×2 + Bunyi Hewan)
+22. Kata Pertama & Keluarga (12–24 Bulan · Grid 3×2 Kata Inti)
+23. Tahapan Gerak & Stimulasi 0–2 Tahun (6 Langkah STPPA)
+
 ✨ Lainnya:
-20. Custom — ketik topik sendiri!
+24. Custom — ketik topik sendiri!
 
 Opsional:
-- Kelompok usia: [3–4 Tahun / 4–5 Tahun / 5–6 Tahun]
+- Kelompok usia: [0–2 Tahun / 3–4 Tahun / 4–5 Tahun / 5–6 Tahun]
 - Nama anak untuk banner judul: ...
 - Bahasa: [ID saja / Dwibahasa ID + EN]
 - Foto anak: [Lampirkan foto / Tanpa foto]
@@ -123,7 +129,7 @@ Penyusunan dan validasi materi edukasi anak (bahasa ramah balita/PAUD, nilai kar
 
 | Dimensi | Kategori & Jumlah Materi |
 | --- | --- |
-| **Kelompok Usia** | `3–4 Tahun` (71) · `4–5 Tahun` (189) · `5–6 Tahun` (209) |
+| **Kelompok Usia** | `0–2 Tahun` *(rujukan STPPA: 0–3, 3–6, 6–9, 9–12, 12–18, 18–24 bln)* · `3–4 Tahun` (71) · `4–5 Tahun` (189) · `5–6 Tahun` (209) |
 | **Elemen CP PAUD** | Nilai Agama & Budi Pekerti (127) · Jati Diri (144) · Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, & Seni / STEAM (198) |
 | **6 Tema Utama** | Makhluk Ciptaan Tuhan (133) · Diri Sendiri (110) · Lingkungan (64) · Indonesia Negeriku (58) · Pekerjaan (54) · Makanan dan Minuman (48) *(+2 literasi awal)* |
 

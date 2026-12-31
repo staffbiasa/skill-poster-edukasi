@@ -368,6 +368,7 @@
 
         <label for="ageGroup">Kelompok Usia PAUD</label>
         <select id="ageGroup">
+          <option value="0-2 Tahun">0–2 Tahun (stimulasi sensorik, motorik &amp; kata pertama)</option>
           <option value="3-4 Tahun">3–4 Tahun (sangat sederhana &amp; ceria)</option>
           <option value="4-5 Tahun" selected>4–5 Tahun (visual + kosakata dasar)</option>
           <option value="5-6 Tahun">5–6 Tahun (siap pramembaca &amp; berhitung awal)</option>
@@ -870,9 +871,81 @@
         ]
       },
       {
+        group: "Stimulasi Usia 0–2 Tahun (STPPA)",
+        id: "kontras_tinggi_0_6",
+        label: "20. Kartu Kontras Tinggi (0–6 Bulan)",
+        title: "LIHAT & FOKUS",
+        subtitle: "VISUAL STIMULATION 0–6 MONTHS",
+        archetype: "Grid Kartu Besar (2 columns x 3 rows of oversized, clean high-contrast shapes for baby eyesight)",
+        theme: "gentle rounded frame, minimal uncluttered layout, soft cream border, calm baby-friendly composition",
+        bg: "clean warm off-white background with very generous spacing for easy visual tracking",
+        items: [
+          ["LINGKARAN", "CIRCLE", "bold black-and-white concentric circle target"],
+          ["BINTANG", "STAR", "large high-contrast red and black star"],
+          ["HATI", "HEART", "bold black, white, and red heart shape"],
+          ["GARIS", "STRIPES", "clean bold wavy black-and-white stripes"],
+          ["BULAN SABIT", "MOON", "large simple crescent moon with smiling eyes"],
+          ["WAJAH SENYUM", "SMILEY FACE", "simple bold happy smiling face"]
+        ]
+      },
+      {
+        group: "Stimulasi Usia 0–2 Tahun (STPPA)",
+        id: "suara_hewan_0_2",
+        label: "21. Suara Hewan Pertama (6–24 Bulan)",
+        title: "SUARA HEWAN",
+        subtitle: "ANIMAL SOUNDS",
+        archetype: "Grid Kartu Besar (2 columns x 3 rows of large friendly animal cards with big sound words)",
+        theme: "soft clouds, tiny stars, musical notes, and calm pastel meadow grass at bottom",
+        bg: "warm cream-to-soft-sky-blue pastel gradient",
+        items: [
+          ["KUCING — MEONG", "CAT — MEOW", "big cute smiling orange cat"],
+          ["SAPI — MOO", "COW — MOO", "big friendly spotted cow"],
+          ["BEBEK — KWEK", "DUCK — QUACK", "big cheerful yellow duck"],
+          ["AYAM — KUKURUYUK", "ROOSTER — COCK-A-DOODLE-DOO", "big cute cartoon rooster"],
+          ["ANJING — GUK", "DOG — WOOF", "big happy brown puppy"],
+          ["DOMBA — MBEEK", "SHEEP — BAA", "big fluffy white sheep"]
+        ]
+      },
+      {
+        group: "Stimulasi Usia 0–2 Tahun (STPPA)",
+        id: "kata_pertama_0_2",
+        label: "22. Kata Pertama & Keluarga (12–24 Bulan)",
+        title: "KATA PERTAMAKU",
+        subtitle: "MY FIRST WORDS",
+        archetype: "Grid Kartu Besar (2 columns x 3 rows of oversized rounded pastel cards with single clear word + big object)",
+        theme: "soft bunting flags, hearts, little clouds, stars, and gentle sparkles",
+        bg: "warm cream-to-soft-sky-blue pastel gradient",
+        items: [
+          ["IBU", "MOM", "warm smiling mother hugging illustration"],
+          ["AYAH", "DAD", "warm smiling father waving illustration"],
+          ["SUSU", "MILK", "cute baby bottle / warm glass of milk"],
+          ["BOLA", "BALL", "big colorful soft ball"],
+          ["BUKU", "BOOK", "big open picture storybook"],
+          ["TIDUR", "SLEEP", "cozy pillow with smiling moon and Zzz"]
+        ]
+      },
+      {
+        group: "Stimulasi Usia 0–2 Tahun (STPPA)",
+        id: "tahapan_gerak_0_2",
+        label: "23. Tahapan Gerak & Stimulasi 0–2 Tahun (STPPA)",
+        title: "TUMBUH & BERGERAK",
+        subtitle: "BABY MILESTONES 0–2 YEARS",
+        archetype: "Urutan Bernomor (2 columns x 3 rows of rounded pastel cards with numbered circular badges 1–6)",
+        theme: "pastel rainbow, tiny stars, hearts, clouds, soft bunting, and blooming grass at bottom",
+        bg: "warm cream-to-soft-sky-blue pastel gradient with soft meadow grass",
+        items: [
+          ["1. TENGKURAP (0–3 BLN)", "TUMMY TIME", "cute smiling baby doing safe tummy time on soft mat"],
+          ["2. BERGULING (3–6 BLN)", "ROLLING OVER", "happy baby rolling gently on pastel playmat"],
+          ["3. DUDUK (6–9 BLN)", "SITTING UP", "smiling baby sitting upright happily"],
+          ["4. MERANGKAK (9–12 BLN)", "CRAWLING", "cute baby crawling toward a soft ball"],
+          ["5. BERDIRI (12–18 BLN)", "STANDING", "cheerful toddler standing holding a wooden toy block"],
+          ["6. BERJALAN (18–24 BLN)", "WALKING", "happy toddler taking confident little steps"]
+        ]
+      },
+      {
         group: "Lainnya",
         id: "custom",
-        label: "20. Custom — Tulis Topik Sendiri",
+        label: "24. Custom — Tulis Topik Sendiri",
         title: "JUDUL POSTER",
         subtitle: "",
         archetype: "Grid Kartu (clean balanced grid matching the item count)",
