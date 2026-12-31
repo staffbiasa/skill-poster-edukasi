@@ -34,10 +34,17 @@ Balas angkanya saja ya (boleh tambahkan nama anak & lampirkan foto!):
 14. Rukun Islam (5 Kartu Bernomor)
 15. Doa Harian Anak (6 Doa Pendek)
 
+🇮🇩 Tema Resmi PAUD Kemendikdasmen (dari 469 materi Rumah Pendidikan):
+16. Kebersihan & Kesehatan Diri (6 Langkah Kebiasaan Sehat)
+17. Mengenal Emosi & Perasaan (Grid 3×2 / Jati Diri)
+18. Menjaga Lingkungan (6 Aksi Baik Pilah Sampah & Rawat Alam)
+19. Indonesia Negeriku (Grid 3×2: Budaya & Nusantara)
+
 ✨ Lainnya:
-16. Custom — ketik topik sendiri!
+20. Custom — ketik topik sendiri!
 
 Opsional:
+- Kelompok usia: [3–4 Tahun / 4–5 Tahun / 5–6 Tahun]
 - Nama anak untuk banner judul: ...
 - Bahasa: [ID saja / Dwibahasa ID + EN]
 - Foto anak: [Lampirkan foto / Tanpa foto]
@@ -110,7 +117,15 @@ Penyusunan dan validasi materi edukasi anak (bahasa ramah balita/PAUD, nilai kar
 - **PAUDPEDIA — Direktorat PAUD, Kemendikdasmen RI:** [https://paudpedia.kemendikdasmen.go.id/](https://paudpedia.kemendikdasmen.go.id/)
   - Kanal yang relevan sebagai inspirasi materi: *Galeri Ceria* (Ruang Cerita, Ruang Bernyanyi, Ruang Baca, Ruang Bermain) serta artikel/panduan karakter dan stimulasi anak usia dini (misalnya program *7 Kebiasaan Anak Indonesia Hebat*).
 - **Rumah Pendidikan — Materi Sumber Belajar Jenjang PAUD (Kemendikdasmen RI):** [https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD)
-  - Pengkategorian materi sesuai tahap perkembangan usia dini (*Ruang Murid → Sumber Belajar → PAUD*): nilai agama & moral, jati diri, serta literasi awal/STEAM.
+  - Katalog terstruktur **469 materi resmi** (judul, usia, elemen, subelemen, tema, dan tautan ke `murid.kemendikdasmen.go.id`) tersedia di [`referensi/materi-paud.json`](referensi/materi-paud.json).
+
+#### Peta Kurikulum PAUD Resmi (Hasil Olahan `referensi/materi-paud.json`)
+
+| Dimensi | Kategori & Jumlah Materi |
+| --- | --- |
+| **Kelompok Usia** | `3–4 Tahun` (71) · `4–5 Tahun` (189) · `5–6 Tahun` (209) |
+| **Elemen CP PAUD** | Nilai Agama & Budi Pekerti (127) · Jati Diri (144) · Dasar-dasar Literasi, Matematika, Sains, Teknologi, Rekayasa, & Seni / STEAM (198) |
+| **6 Tema Utama** | Makhluk Ciptaan Tuhan (133) · Diri Sendiri (110) · Lingkungan (64) · Indonesia Negeriku (58) · Pekerjaan (54) · Makanan dan Minuman (48) *(+2 literasi awal)* |
 
 > Catatan: Gunakan sebagai rujukan substansi dan bahasa yang sesuai tahap perkembangan anak; jangan mengklaim poster sebagai produk resmi Kemendikdasmen dan jangan memakai logo instansi tanpa izin.
 

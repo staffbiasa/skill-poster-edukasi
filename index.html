@@ -366,6 +366,13 @@
           </div>
         </div>
 
+        <label for="ageGroup">Kelompok Usia PAUD</label>
+        <select id="ageGroup">
+          <option value="3-4 Tahun">3–4 Tahun (sangat sederhana &amp; ceria)</option>
+          <option value="4-5 Tahun" selected>4–5 Tahun (visual + kosakata dasar)</option>
+          <option value="5-6 Tahun">5–6 Tahun (siap pramembaca &amp; berhitung awal)</option>
+        </select>
+
         <label>Foto Anak (Opsional)</label>
         <label class="dropzone" id="dropzone" for="photoInput">
           <input type="file" id="photoInput" accept="image/*">
@@ -426,7 +433,8 @@
     <footer>
       Sumber referensi materi:
       <a href="https://paudpedia.kemendikdasmen.go.id/" target="_blank" rel="noopener noreferrer">PAUDPEDIA</a> ·
-      <a href="https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD" target="_blank" rel="noopener noreferrer">Rumah Pendidikan (Sumber Belajar PAUD)</a> — Kemendikdasmen RI
+      <a href="https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD" target="_blank" rel="noopener noreferrer">Rumah Pendidikan (469 Materi PAUD)</a> ·
+      <a href="referensi/materi-paud.json" target="_blank" rel="noopener noreferrer">Katalog JSON</a>
     </footer>
   </div>
 
@@ -790,9 +798,81 @@
         ]
       },
       {
+        group: "Tema Resmi PAUD Kemendikdasmen",
+        id: "kebersihan_diri",
+        label: "16. Kebersihan & Kesehatan Diri (Diri Sendiri)",
+        title: "AKU ANAK SEHAT & BERSIH",
+        subtitle: "HEALTHY & CLEAN HABITS",
+        archetype: "Urutan Bernomor (2 columns x 3 rows of rounded pastel cards with numbered circular badges 1–6)",
+        theme: "sparkles, cute water droplets, soap bubbles, smiling sun, clouds, and blooming meadow grass",
+        bg: "warm cream-to-soft-sky-blue pastel gradient with gentle grass at bottom",
+        items: [
+          ["1. GOSOK GIGI", "BRUSH TEETH", "cute smiling kid brushing teeth with foamy toothbrush"],
+          ["2. CUCI TANGAN", "WASH HANDS", "kid washing hands with soap and bubbles"],
+          ["3. MAKAN BERGIZI", "EAT HEALTHY FOOD", "balanced plate with rice, veggies, fruit, and milk"],
+          ["4. MINUM AIR PUTIH", "DRINK WATER", "happy kid drinking clean water from cup"],
+          ["5. TIDUR CUKUP", "ENOUGH SLEEP", "cozy sleeping kid under smiling moon and stars"],
+          ["6. RAJIN OLAHRAGA", "STAY ACTIVE", "cheerful kid stretching and jumping happily"]
+        ]
+      },
+      {
+        group: "Tema Resmi PAUD Kemendikdasmen",
+        id: "emosi_perasaan",
+        label: "17. Mengenal Emosi & Perasaan (Jati Diri)",
+        title: "EMOSI & PERASAANKU",
+        subtitle: "MY FEELINGS",
+        archetype: "Grid Kartu (2 columns x 3 rows of rounded pastel cards with expressive kawaii faces)",
+        theme: "pastel rainbow, hearts, little clouds, stars, confetti dots, and gentle sparkles",
+        bg: "warm cream-to-soft-lavender-sky pastel gradient",
+        items: [
+          ["SENANG", "HAPPY", "smiling joyful kid face with sparkling eyes"],
+          ["SEDIH", "SAD", "gentle sad face with tiny tear drop"],
+          ["MARAH", "ANGRY", "cute mild grumpy face with rosy cheeks"],
+          ["TAKUT", "SCARED", "surprised shy face holding hands near chest"],
+          ["KAGET", "SURPRISED", "wide-eyed cute surprised face"],
+          ["TENANG & PERCAYA DIRI", "CALM & PROUD", "peaceful smiling kid hugging self warmly"]
+        ]
+      },
+      {
+        group: "Tema Resmi PAUD Kemendikdasmen",
+        id: "lingkungan",
+        label: "18. Menjaga Lingkungan (Lingkungan)",
+        title: "AKU SAYANG LINGKUNGAN",
+        subtitle: "CARING FOR NATURE",
+        archetype: "Urutan Bernomor (2 columns x 3 rows of rounded pastel cards with numbered circular badges 1–6)",
+        theme: "green leaves, smiling earth, butterflies, tiny flowers, clouds, and soft meadow grass",
+        bg: "warm cream-to-soft-mint-sky pastel gradient with blooming grass at bottom",
+        items: [
+          ["1. BUANG SAMPAH DI TEMPATNYA", "TRASH IN THE BIN", "cute kid putting paper into clean trash bin"],
+          ["2. PILAH SAMPAH", "SORT WASTE", "organic and recycling pastel bins with cute icons"],
+          ["3. SIRAM TANAMAN", "WATER PLANTS", "kid watering happy potted plant"],
+          ["4. HEMAT AIR", "SAVE WATER", "turning off faucet neatly with smiling water drop"],
+          ["5. HEMAT LISTRIK", "SAVE ENERGY", "switching off lamp gently with smiling bulb"],
+          ["6. SAYANGI HEWAN & POHON", "LOVE ANIMALS & TREES", "happy kid near smiling tree and little bird"]
+        ]
+      },
+      {
+        group: "Tema Resmi PAUD Kemendikdasmen",
+        id: "indonesia_negeriku",
+        label: "19. Indonesia Negeriku (Budaya & Nusantara)",
+        title: "INDONESIA NEGERIKU",
+        subtitle: "MY BELOVED INDONESIA",
+        archetype: "Grid Kartu (2 columns x 3 rows of rounded pastel cards celebrating Indonesian culture)",
+        theme: "red-white bunting flags, smiling sun, tropical leaves, tiny stars, and pastel archipelago clouds",
+        bg: "warm cream-to-soft-sky-blue pastel gradient with soft meadow hills at bottom",
+        items: [
+          ["BENDERA MERAH PUTIH", "NATIONAL FLAG", "cute waving red and white Indonesian flag"],
+          ["PAKAIAN ADAT", "TRADITIONAL ATTIRE", "smiling kids in colorful Indonesian traditional outfits"],
+          ["RUMAH ADAT", "TRADITIONAL HOUSE", "cute simplified Nusantara stilt house"],
+          ["TARI NUSANTARA", "TRADITIONAL DANCE", "happy child dancing with gentle ribbon movement"],
+          ["JAJANAN PASAR", "TRADITIONAL SNACKS", "cute klepon, kue lapis, and ketupat"],
+          ["KAPAL PINISI", "PINISI SHIP", "cute pastel wooden Pinisi sailboat on waves"]
+        ]
+      },
+      {
         group: "Lainnya",
         id: "custom",
-        label: "16. Custom — Tulis Topik Sendiri",
+        label: "20. Custom — Tulis Topik Sendiri",
         title: "JUDUL POSTER",
         subtitle: "",
         archetype: "Grid Kartu (clean balanced grid matching the item count)",
@@ -808,6 +888,7 @@
     const customItemsEl = document.getElementById("customItems");
     const childNameEl = document.getElementById("childName");
     const langEl = document.getElementById("lang");
+    const ageGroupEl = document.getElementById("ageGroup");
     const includePhotoBlockEl = document.getElementById("includePhotoBlock");
     const poseWrapEl = document.getElementById("poseWrap");
     const poseEl = document.getElementById("pose");
@@ -841,6 +922,7 @@
       const topic = TOPICS.find((t) => t.id === topicEl.value) || TOPICS[0];
       const isCustom = topic.id === "custom";
       const bilingual = langEl.value === "bilingual";
+      const ageGroup = ageGroupEl.value;
       const childName = childNameEl.value.trim().toUpperCase();
       const usePhoto = includePhotoBlockEl.checked;
       const pose = poseEl.value;
@@ -889,7 +971,7 @@ NO CHILD PHOTO:
         ? "bilingual Indonesian (primary, bold) and English (secondary, smaller)"
         : "Indonesian only";
 
-      outputEl.value = `Create a print-ready A3 portrait (297 x 420 mm, aspect ratio 1:1.414 / ~3508 x 4961 px equivalent) personalized kids' educational poster in ${langText}. Leave a clean safe print margin (~12-15 mm) around all edges.
+      outputEl.value = `Create a print-ready A3 portrait (297 x 420 mm, aspect ratio 1:1.414 / ~3508 x 4961 px equivalent) personalized kids' educational poster for age group ${ageGroup} in ${langText}. Leave a clean safe print margin (~12-15 mm) around all edges.
 
 TITLE & HEADER:
 - Main title at the top in chunky rounded playful display font with white sticker outline and soft shadow: "${title}"${subtitleLine}${nameLine}
@@ -924,7 +1006,7 @@ STYLE & QUALITY:
       buildPrompt();
     });
 
-    [customTitleEl, customItemsEl, childNameEl, langEl, includePhotoBlockEl, poseEl].forEach((el) => {
+    [customTitleEl, customItemsEl, childNameEl, langEl, ageGroupEl, includePhotoBlockEl, poseEl].forEach((el) => {
       el.addEventListener("input", buildPrompt);
       el.addEventListener("change", buildPrompt);
     });

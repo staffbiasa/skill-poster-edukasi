@@ -13,10 +13,12 @@ Cocok dipakai untuk membuat:
 
 ```text
 skill-poster-edukasi/
-├── index.html     # Web app sederhana (pilih materi & foto → prompt A3 siap salin)
-├── SKILL.md       # Instruksi skill untuk AI agent (standar skills.sh)
-├── README.md      # Panduan lengkap penggunaan
-└── .gitignore     # Mengabaikan file lokal seperti .DS_Store dan contoh-poster/
+├── index.html                   # Web app sederhana (pilih materi & foto → prompt A3 siap salin)
+├── SKILL.md                     # Instruksi skill untuk AI agent (standar skills.sh)
+├── README.md                    # Panduan lengkap penggunaan
+├── referensi/
+│   └── materi-paud.json         # Katalog olahan 469 materi PAUD Kemendikdasmen (usia, elemen, tema, URL)
+└── .gitignore                   # Mengabaikan file lokal seperti .DS_Store dan contoh-poster/
 ```
 
 > Catatan: Folder `contoh-poster/` sengaja dimasukkan ke `.gitignore` agar foto pribadi anak atau aset referensi pribadi tetap tersimpan di komputer lokal dan tidak ikut ter-publish ke repositori publik.
@@ -127,6 +129,7 @@ Pembuatan dan validasi substansi materi edukasi anak (bahasa ramah balita/PAUD, 
 
 - **PAUDPEDIA — Direktorat PAUD, Kemendikdasmen RI:** [https://paudpedia.kemendikdasmen.go.id/](https://paudpedia.kemendikdasmen.go.id/)
 - **Rumah Pendidikan — Materi Sumber Belajar Jenjang PAUD (Kemendikdasmen RI):** [https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD](https://pusatinformasi.rumahpendidikan.kemendikdasmen.go.id/hc/id/articles/52341540917401-Materi-Sumber-Belajar-Jenjang-Pendidikan-Anak-Usia-Dini-PAUD)
+  - **469 materi** sudah dirapikan menjadi katalog JSON di [`referensi/materi-paud.json`](referensi/materi-paud.json) — terbagi atas **3 kelompok usia** (`3–4 Tahun`: 71, `4–5 Tahun`: 189, `5–6 Tahun`: 209), **3 elemen CP PAUD** (Nilai Agama & Budi Pekerti, Jati Diri, Literasi/Matematika/STEAM), dan **6 tema utama** (*Makhluk Ciptaan Tuhan, Diri Sendiri, Lingkungan, Indonesia Negeriku, Pekerjaan, Makanan & Minuman*).
 
 > Repositori ini adalah proyek komunitas independen (tidak berafiliasi resmi dengan Kemendikdasmen) dan tidak menyertakan logo instansi.
 
